@@ -1,0 +1,50 @@
+.button {
+  /* Base styles (Blick) */
+  background-color: var(--color-fill-brand, #e2001a);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-family: 'InterVariable', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  padding: 0 1.5rem;
+  height: 48px;
+}
+
+.button:hover:not(.disabled) {
+  background-color: var(--color-fill-brand_hover, #b30015);
+}
+
+.button:active:not(.disabled),
+.button:focus:not(.disabled) {
+  outline: none;
+}
+
+/* PME Brand Override */
+.button.pme {
+  background-color: #0055a4;
+  border-radius: 4px;
+  font-family: sans-serif;
+  font-size: 16px;
+  padding: 10px 20px;
+  height: auto;
+  font-weight: 400;
+}
+
+.button.pme:hover:not(.disabled) {
+  background-color: #003f7a;
+}
+
+/* Disabled State */
+.disabled {
+  background-color: #e0e0e0;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.button.pme.disabled {
+  background-color: #ccc;
+  color: #666;
+}

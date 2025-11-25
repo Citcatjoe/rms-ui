@@ -1,0 +1,31 @@
+.title {
+  /* Base styles (Blick) */
+  font-family: 'BlickVariable', sans-serif;
+  color: var(--color-text-default);
+  margin: 0 0 0.5em 0;
+  font-weight: 700;
+}
+
+h1.title {
+  font-size: 22px;
+  line-height: 29px;
+}
+
+h2.title {
+  font-size: 19px;
+  line-height: 22.8px;
+}
+
+/* PME Brand Override */
+.title.pme {
+  font-family: sans-serif;
+  color: var(--color-text-default);
+}
+
+h1.title.pme {
+  font-size: 24px;
+}
+
+h2.title.pme {
+  font-size: 20px;
+}

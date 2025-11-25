@@ -1,0 +1,23 @@
+.tag {
+  /* Base styles (Blick) */
+  display: inline-block;
+  padding: 2.75px 4px;
+  background-color: var(--color-fill-brand);
+  color: white;
+  font-family: 'InterVariable', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+/* PME Brand Override */
+.tag.pme {
+  padding: 4px 8px;
+  background-color: #004E98;
+  color: white;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  border-radius: 4px;
+}

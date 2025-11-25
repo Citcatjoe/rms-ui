@@ -1,0 +1,209 @@
+h2 {
+  margin-bottom: 30px;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem 2rem 2rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--color-fill-default);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--color-stroke-weak, #eee);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.brand-switcher {
+  display: flex;
+  gap: 1rem;
+}
+
+.brand-switcher label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.theme-toggle:focus,
+.theme-toggle:active {
+  outline: none;
+}
+
+/* Layout */
+.layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2rem;
+  min-height: 60vh;
+}
+
+/* Sidebar */
+.sidebar {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.sidebar h3 {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  color: var(--color-text-weak, #666);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sidebar-item {
+  background: none;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 4px;
+  color: var(--color-text-default);
+  font-size: 0.9375rem;
+  transition: background-color 0.15s;
+  outline: none;
+}
+
+.sidebar-item:hover {
+  background-color: var(--color-fill-weak, #f5f5f5);
+}
+
+.sidebar-item.active {
+  background-color: var(--color-fill-weak, #f5f5f5);
+  color: var(--color-text-brand, #e2001a);
+  font-weight: 500;
+}
+
+.sidebar-item:focus,
+.sidebar-item:active {
+  outline: none;
+}
+
+/* Content */
+.content {
+  padding: 0 1rem;
+  max-width: 800px;
+  min-width: 600px;
+  width: 600px;
+}
+
+.component-detail h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--color-text-default);
+}
+
+.variant-section {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-stroke-weak, #eee);
+}
+
+.variant-section:last-child {
+  border-bottom: none;
+}
+
+.variant-section h3 {
+  font-size: 1rem;
+  color: var(--color-text-weak, #666);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.variant-preview {
+  padding: 2rem;
+  background-color: var(--color-fill-weak, #f5f5f5);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.variant-code {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.variant-code pre {
+  margin: 0 !important;
+}
+
+.variant-code code {
+  font-family: ui-monospace, Monaco, Menlo, "Ubuntu Mono", Consolas, monospace !important;
+}
+
+.copy-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  color: var(--color-text-default);
+  overflow: visible;
+}
+
+.copy-button:hover {
+  background-color: var(--color-fill-weak, #f5f5f5);
+}
+
+.copy-button:active {
+  transform: scale(0.95);
+}
+
+.copy-button:focus,
+.copy-button:active {
+  outline: none;
+}
+
+.copy-button.copied {
+  color: #22c55e;
+}
+

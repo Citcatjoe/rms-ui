@@ -1,6 +1,6 @@
 {
   "name": "@citcatjoe/rms-ui",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "type": "module",
   "main": "./dist/rms-ui.umd.cjs",
   "module": "./dist/rms-ui.js",
@@ -10,7 +10,8 @@
       "require": "./dist/rms-ui.umd.cjs"
     },
     "./dist/rms-ui.css": "./dist/rms-ui.css",
-    "./style.css": "./dist/rms-ui.css"
+    "./style.css": "./dist/rms-ui.css",
+    "./dist/*": "./dist/*"
   },
   "files": [
     "dist"
@@ -39,6 +40,7 @@
     "vite": "^7.2.4"
   },
   "dependencies": {
-    "lucide-react": "^0.554.0"
+    "lucide-react": "^0.554.0",
+    "react-syntax-highlighter": "^16.1.0"
   }
 }
